@@ -1,0 +1,2 @@
+{"id":"leave_policy_001","question":"员工请病假需要什么材料？","reference":"员工请病假通常需要提交病假申请，并按员工手册要求提供医疗机构证明或相关证明材料。","expected_sources":["员工手册"],"expected_keywords":["病假","证明"],"filters":{"tenant_id":"public","doc_type":"policy","tags":["请假"]}}
+{"id":"product_manual_001","question":"系统上传文档后会如何处理？","reference":"系统上传文档后会解析文件内容、去重、切块，生成向量并写入知识库，供后续检索问答使用。","expected_sources":["README"],"expected_keywords":["上传","切块","知识库"],"filters":{"tenant_id":"public","doc_type":"manual"}}

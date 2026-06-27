@@ -1,0 +1,4 @@
+# Optional dependencies for eval/run_ragas_eval.py
+ragas>=0.2.0,<0.5.0
+datasets>=2.19.0
+pandas>=2.0.0

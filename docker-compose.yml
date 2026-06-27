@@ -1,0 +1,23 @@
+﻿# docker-compose.yml - RAG智能客服系统
+
+version: '3.8'
+
+services:
+  rag-api:
+    build: .
+    container_name: rag-customer-service
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - PYTHONPATH=/app
+    restart: unless-stopped
+    networks:
+      - rag-network
+
+networks:
+  rag-network:
+    driver: bridge
+
